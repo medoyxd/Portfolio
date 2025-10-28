@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width , initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Omar & Mohamed</h1>
+      <nav class="nav">
+        <ul>
+          <li><a href="#about">About me</a></li>
+          <li><a href="#projects">My Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section id="about">
+      <img src="images/my-photo.jpg" alt="My Photo" />
+      <p>أنا مطور ويب مبتدئ، أتعلم HTML وCSS وأحب أعمل مواقع جميلة وبسيطة.</p>
+    </section>
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="projects">
+        <h3>project 1</h3>
+        <img src="images/project2.jpg" alt="مشروع 1" />
+        <p>Lorem ipsum dolor sit amet</p>
+      </div>
+
+      <div class="projects">
+        <h3>Project 2</h3>
+        <img src="images/project2.jpg" alt="مشروع 2" />
+        <p>Lorem ipsum dolor, sit amet</p>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact US :</h2>
+      <form>
+        <fieldset>
+          <label for="Name">Name :</label>
+          <input
+            class="N&E"
+            id="Name"
+            type="text"
+            required
+            placeholder="Your Name"
+          />
+          <br />
+          <br />
+          <label for="Email">Email :</label>
+          <input id="Email" type="email" required placeholder="Your Email" />
+          <br />
+          <br />
+          <div>
+            <label class="Massage" for="Massage">Massage :</label>
+            <textarea
+              name="Massage"
+              id="Massage"
+              placeholder="Enter Your Massage"
+            ></textarea>
+          </div>
+          <br />
+          <br />
+          <button type="submit">Submit</button>
+        </fieldset>
+      </form>
+    </section>
+    <footer>
+      <h5>© O.M Company 2025</h5>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,94 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+}
+
+header {
+  background: #0077ff;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  display: flex;
+  justify-content: center;
+}
+
+header nav ul li {
+  margin: 0 10px;
+}
+
+header nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.projects {
+  display: inline-block;
+  width: 200px;
+  margin: 20px;
+}
+
+.projects img {
+  width: 100%;
+  height: auto;
+}
+
+#Massage {
+  display: inline-block;
+  vertical-align: top;
+}
+
+label {
+  display: inline-block;
+  width: 100px;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+form input {
+  width: 100%;
+  max-width: 300px;
+  height: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  resize: none;
+  box-sizing: border-box;
+}
+
+textarea {
+  width: 100%;
+  max-width: 300px;
+  height: 120px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  resize: none;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 10px 20px;
+  background: #0077ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  background: #eee;
+  text-align: center;
+  padding: 20px;
+}
