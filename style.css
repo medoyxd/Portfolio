@@ -10,6 +10,9 @@ header {
   color: white;
   padding: 20px;
   text-align: center;
+  text-shadow: 7px 7px 5px gray;
+  display: flex;
+  justify-content: space-between;
 }
 
 header nav ul {
@@ -91,4 +94,26 @@ footer {
   background: #eee;
   text-align: center;
   padding: 20px;
+}
+
+#Abt {
+  text-shadow: 5px 5px 5px gray;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 24px;
+  color: #4b2e05;
+  margin: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #4b2e05;
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: gray;
 }
